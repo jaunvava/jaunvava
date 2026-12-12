@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',monospace" width="1036px" height="490px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #953800;} .value {fill: #0a3069;} .cc {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1036px" height="490px" fill="#f6f8fa" rx="15" stroke="#d0d7de" stroke-width="1"/>
+<text x="15" y="30" fill="#24292f" class="ascii">
+<tspan x="15" y="30">   .--------------------------------.</tspan>
+<tspan x="15" y="50">   |  .--------------------------.  |</tspan>
+<tspan x="15" y="70">   |  | $ dotnet run             |  |</tspan>
+<tspan x="15" y="90">   |  | &gt; listening on :5000     |  |</tspan>
+<tspan x="15" y="110">   |  | $ npm run dev            |  |</tspan>
+<tspan x="15" y="130">   |  | &gt; ready in 312 ms        |  |</tspan>
+<tspan x="15" y="150">   |  |                          |  |</tspan>
+<tspan x="15" y="170">   |  |          ______          |  |</tspan>
+<tspan x="15" y="190">   |  |         / / __ \         |  |</tspan>
+<tspan x="15" y="210">   |  |    __  / / /_/ /         |  |</tspan>
+<tspan x="15" y="230">   |  |   / /_/ / ____/          |  |</tspan>
+<tspan x="15" y="250">   |  |   \____/_/               |  |</tspan>
+<tspan x="15" y="270">   |  |                          |  |</tspan>
+<tspan x="15" y="290">   |  |  C# .NET Vue React       |  |</tspan>
+<tspan x="15" y="310">   |  '--------------------------'  |</tspan>
+<tspan x="15" y="330">   '--------------------------------'</tspan>
+<tspan x="15" y="350">              \__________/</tspan>
+<tspan x="15" y="370">         .----------------------.</tspan>
+<tspan x="15" y="390">        /  [][][][][][][][][]  /</tspan>
+<tspan x="15" y="410">       /  [][][][][][][][][]  /</tspan>
+<tspan x="15" y="430">      '----------------------'</tspan>
+</text>
+<text x="390" y="30" fill="#24292f">
+<tspan x="390" y="30">joao@jaunvava ---------------------------------------------------</tspan>
+<tspan x="390" y="50">. <tspan class="key">Nome</tspan>: <tspan class="cc">........................................</tspan> <tspan class="value">João Pedro Cruz</tspan></tspan>
+<tspan x="390" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="cc">..............................................</tspan> <tspan class="value" id="age_data">23 anos</tspan></tspan>
+<tspan x="390" y="90">. <tspan class="key">Host</tspan>: <tspan class="cc">...........................................</tspan> <tspan class="value">AP2 Soluções</tspan></tspan>
+<tspan x="390" y="110">. <tspan class="key">Kernel</tspan>: <tspan class="cc">........................</tspan> <tspan class="value">Engenheiro de Software Júnior</tspan></tspan>
+<tspan x="390" y="130">. <tspan class="key">Shell</tspan>: <tspan class="cc">...............................</tspan> <tspan class="value">Desenvolvedor FullStack</tspan></tspan>
+<tspan x="390" y="150">. </tspan>
+<tspan x="390" y="170">. <tspan class="key">Languages.Programming</tspan>: <tspan class="cc">....</tspan> <tspan class="value">C#, Python, JavaScript, TypeScript</tspan></tspan>
+<tspan x="390" y="190">. <tspan class="key">Languages.Frameworks</tspan>: <tspan class="cc">............</tspan> <tspan class="value">.NET, Django, React, Vue.js</tspan></tspan>
+<tspan x="390" y="210">. <tspan class="key">Languages.DevOps</tspan>: <tspan class="cc">.............</tspan> <tspan class="value">Docker, AWS, Kubernetes, Linux</tspan></tspan>
+<tspan x="390" y="230">. </tspan>
+<tspan x="390" y="250">. <tspan class="key">Education</tspan>: <tspan class="cc">...............</tspan> <tspan class="value">Ciência da Computação @ Católica-PB</tspan></tspan>
+<tspan x="390" y="270">. <tspan class="key">Projects</tspan>: <tspan class="cc">........................................</tspan> <tspan class="value">Quadro Vivo</tspan></tspan>
+<tspan x="390" y="290">. <tspan class="key">Hobbies</tspan>: <tspan class="cc">.............................</tspan> <tspan class="value">Natureza, Livros, Jogos</tspan></tspan>
+<tspan x="390" y="310">. </tspan>
+<tspan x="390" y="330">- Contact ------------------------------------------------------</tspan>
+<tspan x="390" y="350">. <tspan class="key">Website</tspan>: <tspan class="cc">........................</tspan> <tspan class="value">portfolio-novo-jp.vercel.app</tspan></tspan>
+<tspan x="390" y="370">. <tspan class="key">LinkedIn</tspan>: <tspan class="cc">.....................................</tspan> <tspan class="value">joaopedrosouzs</tspan></tspan>
+<tspan x="390" y="390">. </tspan>
+<tspan x="390" y="410">- GitHub Stats -------------------------------------------------</tspan>
+<tspan x="390" y="430">. <tspan class="key">Repos</tspan>: <tspan class="cc">...................</tspan> <tspan class="value" id="repo_data">19</tspan> <tspan class="cc">|</tspan> <tspan class="key">Followers</tspan>: <tspan class="cc">................</tspan> <tspan class="value" id="follower_data">25</tspan></tspan>
+<tspan x="390" y="450">. <tspan class="key">Contribuições (último ano)</tspan>: <tspan class="cc">............................</tspan> <tspan class="value" id="contrib_data">1.440</tspan></tspan>
+</text>
+</svg>
