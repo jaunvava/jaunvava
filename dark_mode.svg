@@ -31,7 +31,7 @@ text, tspan {white-space: pre;}
 <text x="390" y="30" fill="#c9d1d9">
 <tspan x="390" y="30">joao@jaunvava ---------------------------------------------------</tspan>
 <tspan x="390" y="50">. <tspan class="key">Nome</tspan>: <tspan class="cc">........................................</tspan> <tspan class="value">João Pedro Cruz</tspan></tspan>
-<tspan x="390" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="cc">..............................................</tspan> <tspan class="value" id="age_data">23 anos</tspan></tspan>
+<tspan x="390" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="cc">..............................................</tspan> <tspan class="value" id="age_data">25 anos</tspan></tspan>
 <tspan x="390" y="90">. <tspan class="key">Host</tspan>: <tspan class="cc">...........................................</tspan> <tspan class="value">AP2 Soluções</tspan></tspan>
 <tspan x="390" y="110">. <tspan class="key">Kernel</tspan>: <tspan class="cc">........................</tspan> <tspan class="value">Engenheiro de Software Júnior</tspan></tspan>
 <tspan x="390" y="130">. <tspan class="key">Shell</tspan>: <tspan class="cc">...............................</tspan> <tspan class="value">Desenvolvedor FullStack</tspan></tspan>
