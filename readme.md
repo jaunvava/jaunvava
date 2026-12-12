@@ -5,131 +5,40 @@
   </picture>
 </a>
 
-<p align="left">
-    <a href="https://portfolio-novo-jp.vercel.app/">
-      <img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" />
-    </a>
-<!--     <a href="">
-        <img 
-            alt="Meu insta" 
-            title="Meu insta" 
-            src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-        />
-    </a> -->
-     <a href="https://www.linkedin.com/in/joaopedrosouzs/">
-        <img 
-            alt="Meu LinkedIn" 
-            title="Meu LinkedIn" 
-            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
-    </a>
+<p align="center">
+  <a href="https://portfolio-novo-jp.vercel.app/">
+    <img alt="Meu site" title="Meu site" src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/joaopedrosouzs/">
+    <img alt="Meu LinkedIn" title="Meu LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/jaunvava">
+    <img alt="Visitas ao perfil" title="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=jaunvava&style=for-the-badge&color=7aa2f7&label=VISITAS" />
+  </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=false&width=520&height=40&lines=~%2Flinguagens-e-tecnologias">
+    <img alt="~/linguagens-e-tecnologias" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0969DA&center=true&vCenter=true&repeat=false&width=520&height=40&lines=~%2Flinguagens-e-tecnologias" />
+  </picture>
+</p>
 
-<img 
-    align="left" 
-    alt="C#" 
-    title="C#" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
-/>
-<img 
-    align="left" 
-    alt=".NET" 
-    title=".NET" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Django" 
-    title="Django" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript" 
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React" 
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Vue.js" 
-    title="Vue.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Docker" 
-    title="Docker" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="AWS" 
-    title="AWS" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Kubernetes" 
-    title="Kubernetes" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Linux" 
-    title="Linux" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
-/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpy%2Cdjango%2Cjs%2Cts%2Creact%2Cvue%2Cdocker%2Caws%2Ckubernetes%2Clinux&perline=12&theme=dark">
+    <img alt="C#, .NET, Python, Django, JavaScript, TypeScript, React, Vue, Docker, AWS, Kubernetes, Linux" src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpy%2Cdjango%2Cjs%2Cts%2Creact%2Cvue%2Cdocker%2Caws%2Ckubernetes%2Clinux&perline=12&theme=light" />
+  </picture>
+</p>
 
-<br/>
-<br/>
-
-## 📊 Estatísticas
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=false&width=320&height=40&lines=~%2Festatisticas">
+    <img alt="~/estatisticas" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0969DA&center=true&vCenter=true&repeat=false&width=320&height=40&lines=~%2Festatisticas" />
+  </picture>
+</p>
 
 <table align="center">
   <tr>
